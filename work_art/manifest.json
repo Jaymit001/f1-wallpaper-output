@@ -1,22 +1,15 @@
 {
-  "wallpaper_id": "2026-1299-race-winner-1",
-  "state": "race_winner",
-  "generated_by": "chatgpt-work-imagegen",
-  "render_revision": "20261109T180105Z",
+  "wallpaper_id": "2026-season-champions-antonelli-mercedes",
+  "state": "season_champions",
   "event": {
     "season": 2026,
-    "meeting_key": 1299,
-    "event_name": "São Paulo Grand Prix",
-    "country_name": "Brazil",
-    "circuit_short_name": "Interlagos"
+    "event_name": "2026 Formula 1 World Championships",
+    "meeting_key": null
   },
-  "season": 2026,
-  "meeting_key": 1299,
-  "event_name": "São Paulo Grand Prix",
-  "country_name": "Brazil",
-  "circuit_short_name": "Interlagos",
-  "template_version": "f1-work-v4",
+  "driver_champion": "Kimi Antonelli",
+  "constructor_champion": "Mercedes",
+  "generated_by": "chatgpt-work-imagegen",
+  "render_revision": "20261207T143759Z",
   "lock_base": "work_art/lock_base.png",
-  "home_base": "work_art/home_base.png",
-  "generated_at": "2026-11-09T18:01:05Z"
+  "home_base": "work_art/home_base.png"
 }
